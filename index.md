@@ -85,6 +85,7 @@ See you soon!
 
 Previous meetups:
 
+- 2026-11 11 people ([pics!](https://osdc.zulipchat.com/#narrow/channel/406743-boston/topic/2026-11.20meetup/near/640625198))
 - 2026-10 13 people ([pics!](https://osdc.zulipchat.com/#narrow/channel/406743-boston/topic/2026-10.20meetup/near/632861348))
 - 2026-09 11 people ([pics!](https://osdc.zulipchat.com/#narrow/channel/406743-boston/topic/2026-09.20meetup/near/623926186))
 - 2026-08 9 people
