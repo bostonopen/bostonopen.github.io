@@ -2,6 +2,8 @@
 layout: default
 ---
 
+## Help us decide when to meet in January! Please join the [discussion](https://osdc.zulipchat.com/#narrow/channel/406743-boston/topic/2027-01.20meetup/near/647721150) on Zulip!
+
 Here are the details for the next open source meetup:
 
 {% assign next = site.data.next_meetup %}
